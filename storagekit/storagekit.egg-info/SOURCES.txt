@@ -1,0 +1,9 @@
+pyproject.toml
+storagekit/__init__.py
+storagekit/storage.py
+storagekit.egg-info/PKG-INFO
+storagekit.egg-info/SOURCES.txt
+storagekit.egg-info/dependency_links.txt
+storagekit.egg-info/requires.txt
+storagekit.egg-info/top_level.txt
+tests/test_storage.py

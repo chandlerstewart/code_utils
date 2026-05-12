@@ -1,0 +1,12 @@
+pyproject.toml
+deploykit/__init__.py
+deploykit/cli.py
+deploykit/generate.py
+deploykit.egg-info/PKG-INFO
+deploykit.egg-info/SOURCES.txt
+deploykit.egg-info/dependency_links.txt
+deploykit.egg-info/entry_points.txt
+deploykit.egg-info/requires.txt
+deploykit.egg-info/top_level.txt
+tests/test_cli.py
+tests/test_generate.py

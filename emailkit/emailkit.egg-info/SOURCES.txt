@@ -1,0 +1,10 @@
+pyproject.toml
+emailkit/__init__.py
+emailkit/email.py
+emailkit/templates.py
+emailkit.egg-info/PKG-INFO
+emailkit.egg-info/SOURCES.txt
+emailkit.egg-info/dependency_links.txt
+emailkit.egg-info/requires.txt
+emailkit.egg-info/top_level.txt
+tests/test_email.py

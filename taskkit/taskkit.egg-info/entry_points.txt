@@ -1,0 +1,2 @@
+[console_scripts]
+taskkit = taskkit.cli:main

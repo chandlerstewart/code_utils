@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stripekit"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "stripe>=7.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["stripekit*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

@@ -1,0 +1,5 @@
+aioboto3>=12.0
+
+[test]
+moto[s3]>=5.0
+boto3>=1.35

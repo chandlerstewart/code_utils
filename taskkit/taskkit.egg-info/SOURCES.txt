@@ -1,0 +1,11 @@
+pyproject.toml
+taskkit/__init__.py
+taskkit/cli.py
+taskkit/tasks.py
+taskkit.egg-info/PKG-INFO
+taskkit.egg-info/SOURCES.txt
+taskkit.egg-info/dependency_links.txt
+taskkit.egg-info/entry_points.txt
+taskkit.egg-info/requires.txt
+taskkit.egg-info/top_level.txt
+tests/test_tasks.py

@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: dbkit
+Version: 0.1.0
+Requires-Python: >=3.12
+Requires-Dist: sqlmodel>=0.0.19
+Requires-Dist: sqlalchemy[asyncio]>=2.0
+Requires-Dist: alembic>=1.13
+Provides-Extra: postgres
+Requires-Dist: asyncpg>=0.29; extra == "postgres"
+Provides-Extra: sqlite
+Requires-Dist: aiosqlite>=0.20; extra == "sqlite"
+Provides-Extra: all
+Requires-Dist: asyncpg>=0.29; extra == "all"
+Requires-Dist: aiosqlite>=0.20; extra == "all"

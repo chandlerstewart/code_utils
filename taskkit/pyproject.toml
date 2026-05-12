@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taskkit"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "arq>=0.25.0",
+]
+
+[project.scripts]
+taskkit = "taskkit.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

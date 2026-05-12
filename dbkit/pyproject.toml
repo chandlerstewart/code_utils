@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dbkit"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "sqlmodel>=0.0.19",
+    "sqlalchemy[asyncio]>=2.0",
+    "alembic>=1.13",
+]
+
+[project.optional-dependencies]
+postgres = ["asyncpg>=0.29"]
+sqlite = ["aiosqlite>=0.20"]
+all = ["asyncpg>=0.29", "aiosqlite>=0.20"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dbkit*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

@@ -1,0 +1,13 @@
+sqlmodel>=0.0.19
+sqlalchemy[asyncio]>=2.0
+alembic>=1.13
+
+[all]
+asyncpg>=0.29
+aiosqlite>=0.20
+
+[postgres]
+asyncpg>=0.29
+
+[sqlite]
+aiosqlite>=0.20
